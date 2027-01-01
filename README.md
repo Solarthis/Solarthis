@@ -1,19 +1,16 @@
-### Michael Thom — Georgetown, Guyana
+# Michael Thom
 
-Avionics technician and the person who builds and keeps the software a Guyanese charter airline and a handful of small businesses actually run on. Aircraft systems by day, the same discipline everywhere else: follow the procedure, verify the work, state plainly what has not been checked.
+I’m an avionics technician and software developer in Georgetown, Guyana. At MAT Solutions I build and maintain software for aviation and small businesses.
 
-Most of what is below was written because something broke and the fix needed a record.
+Most of my work starts with a handoff. A reservation becomes a flight. A parts request becomes a stock movement. An invoice becomes a receipt. I build the screens, permission checks and records that let the next person see what happened and what still needs attention.
 
-**Security work**
+## Tools I’ve built
 
-- [estate-hardening](https://github.com/Solarthis/estate-hardening) — read-only audit and hardening of an 89-vhost hosting estate: 31 findings, two critical upload paths closed, rollback and independent review per change, and a 263-check daily regression detector proved with an induced failure.
-- [home-network-family-safety](https://github.com/Solarthis/home-network-family-safety) — DNS-level filtering with a DoH resolver, install/verify/rollback runbooks, and an honest post-mortem of a six-week silent failure.
-- [bin-re-notes](https://github.com/Solarthis/bin-re-notes) — reverse-engineering and runtime notes from getting Windows games to run on Apple Silicon: an XInput proxy shim, Rosetta's exception path, and a measurement showing a hook silently inert under hardened runtime.
+- [Codex Massa](https://github.com/Solarthis/codex-massa) connects Claude Code and Codex through a local MCP server. It breaks work into a checklist and runs verification commands against the resulting changes.
+- [E-Sys CLI](https://github.com/Solarthis/esys-cli) gives scripts a JSON interface for checking local datasets and working with an existing E-Sys installation.
 
-**Systems**
+## Defensive engineering
 
-- [victory-macos-m5](https://github.com/Solarthis/victory-macos-m5) — GTA VI on Apple Silicon, runtime changes and frame-time measurements. Not playable yet; help wanted.
-- [esys-cli](https://github.com/Solarthis/esys-cli) — MIT-licensed JSON CLI for external E-Sys installations and local dataset verification.
-- [presence-macos](https://github.com/Solarthis/presence-macos) — on-device presence detection that covers the screens when you walk away; Touch ID to restore.
+I review access boundaries, file handling and hosting configuration. When I fix a problem, I want a repeatable check that will catch it if it comes back, and a recovery procedure someone else can follow.
 
-Working notes and everything else are under the repos tab. Written notes over screenshots, numbers over adjectives.
+Client systems and their audit records stay private.
